@@ -53,7 +53,7 @@ six==1.16.0
     #   blessed
     #   chalice
     #   python-dateutil
-urllib3==1.26.11
+urllib3==2.8.0
     # via botocore
 wcwidth==0.2.5
     # via blessed
