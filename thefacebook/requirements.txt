@@ -36,7 +36,7 @@ mypy-extensions==0.4.3
     # via chalice
 numpy==1.23.2
     # via face-recognition
-pillow==9.2.0
+pillow==13.0.0
     # via face-recognition
 pynamodb==5.1.0
     # via -r base.in
