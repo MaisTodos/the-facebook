@@ -30,7 +30,7 @@ jmespath==0.10.0
     # via
     #   botocore
     #   chalice
-marshmallow==3.14.1
+marshmallow==3.26.2
     # via -r base.in
 mypy-extensions==0.4.3
     # via chalice
